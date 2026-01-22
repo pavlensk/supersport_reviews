@@ -1,0 +1,1 @@
+web: gunicorn reviews_app:app
